@@ -120,7 +120,7 @@ for c, mach in zip(mcolors, machines):
         rows.append((mach, n, piv.loc[n].idxmax(), piv.loc[n].idxmin(), v))
     ax.plot(ratio.index, ratio.values, color=c, lw=2, marker="o", ms=6, mec="white", mew=1,
             label=LABEL.get(mach, mach))
-    ax.annotate(f"{ratio.values[-1]:.0f}×", (ratio.index[-1], ratio.values[-1]), xytext=(6, 0),
+    ax.annotate(f"{ratio.values[-1]:.1f}×", (ratio.index[-1], ratio.values[-1]), xytext=(6, 0),
                 textcoords="offset points", va="center", color=INK, fontsize=9)
 ax.set_xscale("log")
 ax.set_xticks([32, 64, 128, 250, 500, 750, 1000, 1500])
