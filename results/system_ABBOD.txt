@@ -1,0 +1,15 @@
+matmul_bench version: 1.0
+machine: ABBOD
+cpu: AMD Ryzen 7 4800H with Radeon Graphics         
+run started: Mon Nov 09 15:09:46 2026
+rounds (repetitions per configuration): 10
+block size (blocked version): 64
+pinned to logical cpu: 2
+compiler: gcc 13-win32
+logical processors: 16
+installed RAM (MB): 15791
+on mains power: yes
+cache: L1 data, 32 KB each, line 64 B, x8
+cache: L1 instruction, 32 KB each, line 64 B, x8
+cache: L2 unified, 512 KB each, line 64 B, x8
+cache: L3 unified, 4096 KB each, line 64 B, x2

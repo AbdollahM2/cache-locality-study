@@ -1,0 +1,18 @@
+matmul_bench version: 1.0
+machine: MSI
+cpu: 13th Gen Intel(R) Core(TM) i7-13700F
+run started: Mon Nov 09 15:24:36 2026
+rounds (repetitions per configuration): 10
+block size (blocked version): 64
+pinned to logical cpu: 2
+compiler: gcc 13-win32
+logical processors: 24
+installed RAM (MB): 32616
+on mains power: yes
+cache: L1 data, 48 KB each, line 64 B, x8
+cache: L1 instruction, 32 KB each, line 64 B, x8
+cache: L2 unified, 2048 KB each, line 64 B, x8
+cache: L1 data, 32 KB each, line 64 B, x8
+cache: L1 instruction, 64 KB each, line 64 B, x8
+cache: L2 unified, 4096 KB each, line 64 B, x2
+cache: L3 unified, 30720 KB each, line 64 B, x1

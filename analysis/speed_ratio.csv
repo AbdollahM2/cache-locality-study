@@ -1,0 +1,17 @@
+machine,size,fastest,slowest,ratio
+ABBOD,32,kij,kji,1.65
+ABBOD,64,kij,jki,2.30
+ABBOD,128,kij,jki,3.31
+ABBOD,250,kij,ijk,1.71
+ABBOD,500,kij,jki,2.73
+ABBOD,750,ikj,kji,3.98
+ABBOD,1000,ikj,kji,3.65
+ABBOD,1500,ikj,kji,8.70
+MSI,32,ijk,kji,2.34
+MSI,64,ijk,kji,2.34
+MSI,128,kij,jki,6.17
+MSI,250,kij,kji,2.32
+MSI,500,kij,kji,3.34
+MSI,750,kij,jki,3.75
+MSI,1000,kij,jki,15.73
+MSI,1500,kij,kji,27.16
